@@ -6,7 +6,7 @@ export default async function DashboardPage() {
   const firstName=(user?.user_metadata?.full_name||"Student").split(" ")[0];
   return <main className="content">
     <div className="eyebrow">YOUR COLLEGE COMMAND CENTER</div>
-    <h1>Welcome back, {firstName}.</h1><p className="sub">A clearer view of what's ahead starts here.</p>
+    <h1>Welcome back, {firstName}.</h1><p className="sub">A clearer view of what&apos;s ahead starts here...</p>
     <section className="grid">
       {[["0","Upcoming assignments"],["0","Classes this semester"],["—","Current GPA"],["$0","Monthly budget remaining"]].map(([v,l])=><div className="card" key={l}><div className="metric">{v}</div><div className="metric-label">{l}</div></div>)}
     </section>
